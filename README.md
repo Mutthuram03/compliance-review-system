@@ -219,18 +219,6 @@ The system is developed around the following principles:
 - **Modularity:** Separate review capabilities into independently maintained components.
 - **Versioned Skills:** Maintain versioned definitions for individual review capabilities.
 
-## Development Roadmap
-
-- [ ] Complete core submission review workflows.
-- [ ] Improve citation integrity validation.
-- [ ] Enhance code quality assessment.
-- [ ] Expand report structure validation.
-- [ ] Improve Responsible AI disclosure evaluation.
-- [ ] Strengthen evidence verification mechanisms.
-- [ ] Expand automated testing.
-- [ ] Improve dashboard functionality and usability.
-- [ ] Validate security and deployment configurations.
-
 ## Project Documentation
 
 Additional technical documentation is available in the repository:
